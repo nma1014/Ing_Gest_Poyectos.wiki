@@ -9,6 +9,7 @@ La primera parte se centra en las prácticas más extendidas de scrum. Desarroll
 
 La segunda parte ahonda en los principios y valores de scrum. 
 
+***
 #Glosario de palabras
 
 
