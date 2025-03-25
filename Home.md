@@ -1,5 +1,6 @@
 Somos el grupo de trabajo formado por Carmen Gamarra, Itsaso Madrigal y Noa Martínez de la Universidad de Burgos del Grado de Ingeniería de la Salud
-Nombre y referencia de los alumnos:
+
+**Nombre y referencia de los alumnos:**
 * Carmen Gamarra: carmengamarra27
 * Itsaso Madrigal: imr1012
 * Noa Martínez: nma1014
