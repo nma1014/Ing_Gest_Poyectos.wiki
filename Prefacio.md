@@ -10,13 +10,6 @@ La primera parte se centra en las prácticas más extendidas de scrum. Desarroll
 La segunda parte ahonda en los principios y valores de scrum. 
 
 ***
-# Glosario de palabras
-
-***
-# Diagrama conceptual
-
-***
-
 # Preguntas de comprensión
 **¿Cuándo es adecuado el temario de este libro?** Cuando importe más el talento del trabajador que las herramientas o procesos.
 
