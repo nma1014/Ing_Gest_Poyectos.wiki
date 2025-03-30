@@ -13,5 +13,5 @@ hh
 e
 ***
 # Enlaces de interés
-
+[Libro scrum](https://www.scrummanager.com/bok/index.php?title=Scrum_Manager_BoK)
 ***
