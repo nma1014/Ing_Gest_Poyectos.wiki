@@ -6,7 +6,8 @@ Resumen
 hh
 ***
 # Diagrama Conceptual
-jj
+![image](https://github.com/user-attachments/assets/f237e851-e7fe-4330-ad12-a74505f99aa5)
+
 ***
 # Preguntas de comprensión
 e
