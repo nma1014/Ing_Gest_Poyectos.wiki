@@ -6,7 +6,8 @@ Resumen
 hh
 ***
 # Diagrama Conceptual
-jj
+![image](https://github.com/user-attachments/assets/bc48e2c8-6e44-47d7-95ca-966c5a67037d)
+
 ***
 # Preguntas de comprensión
 **¿Cuál es la diferencia principal entre la gestión ágil y la gestión predictiva?** Los valores de la gestión ágil son la anticipación y la adaptación, mientras que la gestión predictiva se centra en garantizar el cumplimiento de agendas y presupuestos.
