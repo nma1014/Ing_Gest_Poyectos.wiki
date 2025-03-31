@@ -20,5 +20,6 @@ hh
 ***
 # Enlaces de interés
 * Video explicativo sobre la gestión productiva y la gestión evolutiva: [Gestión predictiva y evolutiva](https://www.youtube.com/watch?v=vQrFunXuURc)
+* Video explicativo sobre los objetivos de la gestión productiva y la gestión evolutiva: [Objetivos de la gestión predictiva y la evolutiva](https://www.youtube.com/watch?v=57pcynW3pQo)
 ***
 
