@@ -19,6 +19,6 @@ hh
 **¿Cómo surgió el concepto de Scrum y qué relación tiene con el rugby?** Su origen etimológico proviene del rugby, donde el término scrum describe la formación en la que los jugadores de ambos equipos empujan para obtener el balón sin usar las manos. En los años 80, los investigadores Ikujiro Nonaka y Hirotaka Takeuchi aplicaron este término a la gestión empresarial tras estudiar empresas japonesas que destacaban por su innovación,
 ***
 # Enlaces de interés
-
+* Video explicativo sobre la gestión productiva y la gestión evolutiva: [Gestión predictiva y evolutiva](https://www.youtube.com/watch?v=vQrFunXuURc)
 ***
 
