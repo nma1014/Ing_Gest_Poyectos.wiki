@@ -30,7 +30,13 @@ Si se va a trabajar con Scrum, se recomienda leer el manual y seguir sus instruc
 ***
 
 # Glosario de términos
-hh
+* **Agilidad:** enfoque de gestión que prioriza la adaptabilidad y la  respuesta rápida a los cambios.
+* **Ingeniería de procesos:** tipo de gestión cuyo éxito y calidad del resultado depende de la calidad de los procesos empleados.
+* **Gestión predictiva:** tipo de gestión centrada en garantizar el cumplimiento de agendas y presupuestos.
+* **Scrum:** modelo de desarrollo ágil caracterizado por equipos autónomos y autogestionados. Utiliza una estrategia de desarrollo incremental, solapando las diferentes fases del desarrollo. La calidad del resultado radica en el conocimiento tácito de las personas y su creatividad.
+* **Desarrollo incremental continuo:** dentro del desarrollo incremental, emplea técnicas para lograr un flujo continuo de desarrollo del producto.
+* **Desarrollo iterativo:** dentro del desarrollo incremental, emplea técnicas de tiempo prefijado (_"timeboxing"_) para mantener la producción del producto a un ritmo fijo.
+
 ***
 # Diagrama Conceptual
 ![image](https://github.com/user-attachments/assets/bc48e2c8-6e44-47d7-95ca-966c5a67037d)
