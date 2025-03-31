@@ -1,5 +1,19 @@
 # Resumen de contenidos
-Resumen
+## #01. Agilidad
+La gestión ágil surge como una alternativa a la gestión de proyectos predictiva. Mientras que la gestión predictiva se basa en una planificación detallada, presupuestos fijos y plazos estrictos, la gestión ágil es más flexible, capaz de responder rápidamente a cambios e innovaciones.
+
+La gestión predictiva surgió a raíz de la _"crisis del software"_ en 1968. En este contexto, la OTAN organizó una conferencia que enfatizó la necesidad de desarrollar una Ingeniería del Software basada en dos pilares fundamentales:
+* **Ingeniería de proyectos:** la calidad del resultados depende de la calidad de los proyectos, no de la cualificación extrema de los trabajadores.
+* **Gestión predictiva:** garantiza el cumplimiento de plazos y presupuestos.
+
+Sin embargo, a medida que evolucionaba la industria, este modelo fue cuestionado, ya que no resultaba eficaz en entornos cambiantes. Esta oposición dio paso a la gestión ágil como alternativa.
+
+## #02. El Manifiesto Ágil
+
+
+## #03. Desmontando la gestión de proyectos
+
+## #04. Diferenciando prácticas de principios y valores
 ***
 
 # Glosario de términos
