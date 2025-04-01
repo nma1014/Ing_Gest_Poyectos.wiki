@@ -29,7 +29,7 @@ Para adaptar Scrum a distintos contextos, se pueden aplicar prácticas como Scru
 
 ***
 # Diagrama Conceptual
-![Image](https://github.com/user-attachments/assets/bc48e2c8-6e44-47d7-95ca-966c5a67037d)
+![Image](https://github.com/user-attachments/assets/60bb0bde-0c44-438f-8f92-1373a9c9efe2)
 ***
 
 # Preguntas de comprensión
