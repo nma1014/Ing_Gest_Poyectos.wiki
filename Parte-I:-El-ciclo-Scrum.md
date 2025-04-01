@@ -28,7 +28,13 @@ Los eventos en Scrum incluyen:
 Scrum utiliza técnicas como Story Points y Velocity para estimar el esfuerzo de las tareas. La medición se basa en la entrega de valor en cada Sprint, priorizando adaptabilidad y aprendizaje continuo.
 ***
 # Glosario de términos
-hh
+* **Sprint:** también llamado "iteración", es la unidad fundamental de scrum. Es cada una de las etapas de trabajo con un objetivo concreto dentro del proyecto. De duración no superior a las 6 semanas.
+* **Scrum diario:** breve reunión diaria del equipo para revisar el avance y posibles problemas en el desarrollo.
+* **Pila del producto:** lista priorizada de las necesidades del cliente, expresadas como historias de usuario.
+* **Historia de usuario:** descripción corta, simple y específica del valor que un producto/servicio debe proporcionar al usuario final.
+* **Pila del sprint:** lista de trabajo que refleja los requisitos del equipo de desarrolladores durante el sprint.
+* **Incremento:** resultado final de cada sprint.
+
 ***
 # Diagrama Conceptual
 ![image](https://github.com/user-attachments/assets/f237e851-e7fe-4330-ad12-a74505f99aa5)
