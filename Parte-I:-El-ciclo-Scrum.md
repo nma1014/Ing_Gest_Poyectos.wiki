@@ -53,21 +53,21 @@ hh
 > El progreso se mide mediante la velocidad del equipo, calculada en función de los Story Points completados en cada Sprint. La estimación ágil permite evaluar el esfuerzo necesario para cada tarea, promoviendo adaptabilidad y planificación efectiva en función del valor entregado en cada iteración.
 ***
 # Enlaces de interés
-[Libro scrum](https://www.scrummanager.com/bok/index.php?title=Scrum_Manager_BoK)
+* [Libro scrum](https://www.scrummanager.com/bok/index.php?title=Scrum_Manager_BoK)
 
-[Video explicativo SCRUM](https://www.youtube.com/watch?v=SlZfzLRGYBA)
+* [Video explicativo SCRUM](https://www.youtube.com/watch?v=SlZfzLRGYBA)
 
-[Scrum Manager Podcast: Las 5 claves de un buen product owner](https://open.spotify.com/episode/5OwC380a6pWE1iV59Mchqo?si=80e27682603a42b4&nd=1&dlsi=05d3d22abbb84584)
+* [Scrum Manager Podcast: Las 5 claves de un buen product owner](https://open.spotify.com/episode/5OwC380a6pWE1iV59Mchqo?si=80e27682603a42b4&nd=1&dlsi=05d3d22abbb84584)
 
-[Scrum Manager Podcast: cómo crear un backlog](https://open.spotify.com/episode/7hGoEqV2uZL47uZZN6GXfk?si=2eb790bebe644aa8&nd=1&dlsi=e4fed3602a264c9b)
+* [Scrum Manager Podcast: cómo crear un backlog](https://open.spotify.com/episode/7hGoEqV2uZL47uZZN6GXfk?si=2eb790bebe644aa8&nd=1&dlsi=e4fed3602a264c9b)
 
-[Scrum Manager Podcast: definition of done](https://open.spotify.com/episode/0GjNQprSs7wbQ8s6G0lGXu?si=2d94f9fd7d1f4770&nd=1&dlsi=d59ce80f6a824059)
+* [Scrum Manager Podcast: definition of done](https://open.spotify.com/episode/0GjNQprSs7wbQ8s6G0lGXu?si=2d94f9fd7d1f4770&nd=1&dlsi=d59ce80f6a824059)
 
-[Scrum Manager Podcast: Cómo se crea una historia de usuario](https://open.spotify.com/episode/07cSgNf9znGHU93kAm2qaU?si=9813747ed602458b&nd=1&dlsi=0e85ca081639457a)
+* [Scrum Manager Podcast: Cómo se crea una historia de usuario](https://open.spotify.com/episode/07cSgNf9znGHU93kAm2qaU?si=9813747ed602458b&nd=1&dlsi=0e85ca081639457a)
 
-[Scrum Manager Podcast: 5 características de una buena historia de ususario](https://open.spotify.com/episode/5PMBIIhu0cuW9GkA2xNGV5?si=6e579095f4e542d5&nd=1&dlsi=add653bf99be4421)
+* [Scrum Manager Podcast: 5 características de una buena historia de ususario](https://open.spotify.com/episode/5PMBIIhu0cuW9GkA2xNGV5?si=6e579095f4e542d5&nd=1&dlsi=add653bf99be4421)
 
-[Scrum Manager Podcast: Eventos de scrum](https://open.spotify.com/episode/7basfIeLN9L5A6FMOGHAf3?si=7d5e6974f32f49af&nd=1&dlsi=e6f4c856e8c44c1e)
+* [Scrum Manager Podcast: Eventos de scrum](https://open.spotify.com/episode/7basfIeLN9L5A6FMOGHAf3?si=7d5e6974f32f49af&nd=1&dlsi=e6f4c856e8c44c1e)
 
-[Estimaciones ágiles, métricas de productividad](https://www.scrummanager.com/blog/2019/12/estimaciones-agiles-metricas-de-productividad-noestimates-y-otros-animales/)
+* [Estimaciones ágiles, métricas de productividad](https://www.scrummanager.com/blog/2019/12/estimaciones-agiles-metricas-de-productividad-noestimates-y-otros-animales/)
 ***
