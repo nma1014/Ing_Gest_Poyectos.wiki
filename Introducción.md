@@ -1,5 +1,5 @@
 # Resumen de contenidos
-## #01. Agilidad
+## Agilidad
 La gestión ágil surge como una alternativa a la gestión de proyectos predictiva. Mientras que la gestión predictiva se basa en una planificación detallada, presupuestos fijos y plazos estrictos, la gestión ágil es más flexible, capaz de responder rápidamente a cambios e innovaciones.
 
 La gestión predictiva surgió a raíz de la _"crisis del software"_ en 1968. En este contexto, la OTAN organizó una conferencia que enfatizó la necesidad de desarrollar una Ingeniería del Software basada en dos pilares fundamentales:
@@ -8,7 +8,7 @@ La gestión predictiva surgió a raíz de la _"crisis del software"_ en 1968. En
 
 Sin embargo, a medida que evolucionaba la industria, este modelo fue cuestionado, ya que no resultaba eficaz en entornos cambiantes. Esta oposición dio paso a la gestión ágil como alternativa.
 
-## #02. El Manifiesto Ágil
+## El Manifiesto Ágil
 Cuatro postulados que representan los valores sobre los que se asientan los métodos ágiles. Se valora:
 * Los individuos y su interacción sobre los procesos y herramientas.
 * El software funcional sobre la documentación exhaustiva.
@@ -17,7 +17,7 @@ Cuatro postulados que representan los valores sobre los que se asientan los mét
 
 Además de estos postulados, el _Manifiesto Ágil_ establece 12 principios, entre los que destacamos la bienvenida de los requisitos cambiantes, la entrega con frecuencia de software que funcione, la conversación cara a cara como el método más eficaz de comunicación, o la importancia de la simplicidad. 
 
-## #03. Desmontando la gestión de proyectos
+## Desmontando la gestión de proyectos
 Los modelos de gestión pueden desglosarse en tres conceptos clave:
 * **Desarrollo:** completo (con requisitos definidos desde el inicio) o incremental (la descripción del producto final evoluciona durante el desarrollo).
 * **Trabajo:** siguiendo un modelo secuencial ("en cascada") o concurrente (fases solapadas en el tiempo).
@@ -25,7 +25,7 @@ Los modelos de gestión pueden desglosarse en tres conceptos clave:
 
 Scrum es una metodología ágil que utiliza un desarrollo incremental y solapa fases para mayor flexibilidad. Se apoya en equipos autónomos y autogestionados, donde la calidad del resultado depende de su conocimiento y creatividad.
 
-## #04. Diferenciando prácticas de principios y valores
+## Diferenciando prácticas de principios y valores
 Si se va a trabajar con Scrum, se recomienda leer el manual y seguir sus instrucciones. Es necesario desaprender las prácticas y adaptar los principios y valores de Scrum a nuestros proyectos y equipos.
 ***
 
