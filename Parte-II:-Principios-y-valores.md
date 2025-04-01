@@ -34,5 +34,8 @@ jj
 **¿Cúales son las prácticas para flexibilizar scrum?** Control del avance (gráfico de avance o burn down chart, gráfico de producto o burn up chart, kanban), estimación (estimación de póquer, en la pared, sin puntos de historia, #Noestimates) y métodos de trabajo (diagramas para retrospectivas como espina de pez y árbol, técnicas a prueba de errores y trabajo en pareja).
 ***
 # Enlaces de interés
-
+* Manual sobre los principios y valores ágiles: [Principios y valores ágiles en profundidad](https://agilevel.com/index.html)
+* Video explicativo sobre el _Burn Down Chart_: [Burn Down Chart](https://www.youtube.com/watch?v=hveuhx7rZgw)
+* Video explicativo sobre el _Burn Up CHart_: [Burn Up Chart](https://www.youtube.com/watch?v=jdyodO-uFBk)
+* Video explicativo sobre la estimación en la pared: [Estimación en la pared](https://www.youtube.com/watch?v=4O2BRg9kDU4)
 ***
