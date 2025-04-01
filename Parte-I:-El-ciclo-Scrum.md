@@ -35,7 +35,24 @@ hh
 
 ***
 # Preguntas de comprensión
-e
+1. ¿Cuál es la diferencia entre un miembro comprometido y un implicado en Scrum?
+> Los comprometidos son aquellos que participan activamente en el desarrollo del producto, como el equipo de desarrollo, el Product Owner y el Scrum Master. En cambio, los implicados son personas interesadas en el proyecto, como gerentes, clientes o departamentos de marketing, pero sin una participación directa en el trabajo diario.
+
+2. ¿Cuáles son los tres roles principales en Scrum y cuál es la función de cada uno?
+> * Scrum Master: Facilita el proceso, elimina impedimentos y guía al equipo en la aplicación de Scrum.
+
+> * Product Owner: Define la visión del producto, gestiona el Product Backlog y prioriza tareas según el valor que aportan.
+
+> * Equipo de desarrollo: Autogestionado y multifuncional, encargado de completar las tareas comprometidas en cada Sprint.
+
+3. ¿Qué eventos forman parte del ciclo Scrum y cuál es su propósito?
+> * Sprint Planning: Planificación de las tareas a desarrollar en el Sprint.
+> * Daily Scrum: Reunión diaria de 15 minutos para sincronizar el equipo.
+> * Sprint Review: Presentación del incremento desarrollado para recibir retroalimentación.
+> * Sprint Retrospective: Evaluación del proceso para identificar mejoras en la siguiente iteración.
+
+4. ¿Cómo se mide el progreso en Scrum y qué importancia tiene la estimación ágil?
+> El progreso se mide mediante la velocidad del equipo, calculada en función de los Story Points completados en cada Sprint. La estimación ágil permite evaluar el esfuerzo necesario para cada tarea, promoviendo adaptabilidad y planificación efectiva en función del valor entregado en cada iteración.
 ***
 # Enlaces de interés
 [Libro scrum](https://www.scrummanager.com/bok/index.php?title=Scrum_Manager_BoK)
