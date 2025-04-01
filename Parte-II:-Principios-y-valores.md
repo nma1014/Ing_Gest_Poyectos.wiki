@@ -29,9 +29,9 @@ Para adaptar Scrum a distintos contextos, se pueden aplicar prácticas como Scru
 
 ***
 # Diagrama Conceptual
-
-
+![Image](https://github.com/user-attachments/assets/bc48e2c8-6e44-47d7-95ca-966c5a67037d)
 ***
+
 # Preguntas de comprensión
 **1. ¿Cuáles son los principios en los que se basa Scrum?** 
 > Entrega de valor, mejora continua, desarrollo iterativo e incremental, ritmo de trabajo sostenible, atención continua a la excelencia, operativa visible, cadencia y sincronización global y personas sobre procesos.
