@@ -30,6 +30,7 @@ Para adaptar Scrum a distintos contextos, se pueden aplicar prácticas como Scru
 ***
 # Diagrama Conceptual
 
+
 ***
 # Preguntas de comprensión
 **1. ¿Cuáles son los principios en los que se basa Scrum?** 
