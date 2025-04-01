@@ -11,11 +11,14 @@ La segunda parte ahonda en los principios y valores de scrum.
 
 ***
 # Preguntas de comprensión
-**¿Cuándo es adecuado el temario de este libro?** Cuando importe más el talento del trabajador que las herramientas o procesos.
+**1. ¿Cuándo es adecuado el temario de este libro?** 
+> Cuando importe más el talento del trabajador que las herramientas o procesos.
 
-**¿Cuáles son los componentes principales?**  Roles, artefactos y eventos.
+**2. ¿Cuáles son los componentes principales?**  
+> Roles, artefactos y eventos.
 
-**¿Qué expone el libro?** El origen de scrum, sus componentes principales y los principios y valores de este.
+**3. ¿Qué expone el libro?** 
+> El origen de scrum, sus componentes principales y los principios y valores de este.
 
 
 ***
