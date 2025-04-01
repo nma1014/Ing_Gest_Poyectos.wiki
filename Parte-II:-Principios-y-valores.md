@@ -21,7 +21,12 @@ Para adaptar Scrum a distintos contextos, se pueden aplicar prácticas como Scru
 ***
 
 # Glosario de términos
-hh
+* **Entrega de valor:** entrega temprana y continua de valor al cliente, contando con su colaboración y comprensión de su visión.
+* **Mejora continua:** reflexión sobre la efectividad y adaptabilidad de los métodos de trabajo empleados. 
+* **Burn down chart:** también llamado "gráfico de avance", se actualiza a lo largo del sprint para monitorizar el ritmo de avance. Así, permite la detección temprana de desviaciones.
+* **Burn up chart:** también llamado "gráfico de producto", representa la evolución previsible en función de la velocidad del equipo.
+* **Kanban:** técnica para gestionar, de forma visual, un flujo continuo de avance, sin dividir el trabajo en sprints de duración predeterminada. El equipo anota las historias o tareas y las posiciona sobre un tablero.
+
 ***
 # Diagrama Conceptual
 jj
